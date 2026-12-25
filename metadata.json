@@ -1,0 +1,6 @@
+{
+  "name": "Study Music & Ambient Soundscape",
+  "description": "An interactive relaxing music generator and study soundscape with lofi synth pads, binaural focus beats, nature ambience, and Pomodoro study timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
